@@ -11,14 +11,14 @@
 <meta name="theme-color" content="#F5ECDA">
 <meta property="og:title" content="Tovmasyan Dental Clinic — Armavir">
 <meta property="og:image" content="clinic1.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%238A6A2F' d='M12 3c-3 0-5 2-5 5.5 0 3 1.2 5 1.6 8 .2 1.6 1 2.5 1.9 2.5s1.3-1 1.5-2.3c.2-1.4.5-2.2 1-2.2s.8.8 1 2.2c.2 1.3.6 2.3 1.5 2.3s1.7-.9 1.9-2.5c.4-3 1.6-5 1.6-8C17 5 15 3 12 3Z'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%2394782F' d='M12 3c-3 0-5 2-5 5.5 0 3 1.2 5 1.6 8 .2 1.6 1 2.5 1.9 2.5s1.3-1 1.5-2.3c.2-1.4.5-2.2 1-2.2s.8.8 1 2.2c.2 1.3.6 2.3 1.5 2.3s1.7-.9 1.9-2.5c.4-3 1.6-5 1.6-8C17 5 15 3 12 3Z'/%3E%3C/svg%3E">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Noto+Sans+Armenian:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
-:root{--ink:#2E2519;--blue:#8A6A2F;--sky:#F5ECDA;--coral:#D4AF62;--muted:#6B5F4E;--f:'Montserrat','Noto Sans Armenian',sans-serif}
+:root{--ink:#32353A;--blue:#94782F;--sky:#F5ECDA;--coral:#D4AF62;--muted:#5F636A;--f:'Montserrat','Noto Sans Armenian',sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
 body{font:16px/1.65 var(--f);color:var(--ink);background:#FFFBF3;overflow-x:hidden}
@@ -62,9 +62,9 @@ h2{font-size:clamp(26px,3.2vw,38px);line-height:1.3;margin-bottom:14px}.section-
 .gallery-tile figcaption{position:absolute;left:16px;bottom:16px;background:#fff;padding:6px 16px;border-radius:99px;font-size:13px;font-weight:700}
 .testimonial-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .testimonial-card{padding:28px;border:2px solid var(--sky);border-radius:20px}.role{margin-top:14px;font-size:13px;color:var(--muted)}
-.booking-section{background:var(--ink);color:#fff}.booking-section .section-head p{color:#E8DDC4}
+.booking-section{background:var(--ink);color:#fff}.booking-section .section-head p{color:#E2E4E7}
 .booking-grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:40px;align-items:start}
-.info-row{padding:14px 0;border-bottom:1px solid #4A3D2A;display:flex;flex-direction:column;overflow-wrap:anywhere}.label{font-size:13px;color:#E3C27C}
+.info-row{padding:14px 0;border-bottom:1px solid #51555C;display:flex;flex-direction:column;overflow-wrap:anywhere}.label{font-size:13px;color:#E3C27C}
 #booking-form{background:#fff;color:var(--ink);padding:28px;border-radius:24px}
 .form-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .field{display:flex;flex-direction:column;gap:6px;margin-bottom:16px;min-width:0}.field label{font-size:13px;font-weight:600}.req{color:var(--coral)}
@@ -84,6 +84,22 @@ footer{display:flex;justify-content:space-between;gap:16px;padding:32px 24px 90p
 .js-fx .reveal{opacity:0;transform:translateY(32px);transition:opacity .6s,transform .6s,background .3s}.js-fx .reveal.in{opacity:1;transform:none}}
 @media(max-width:940px){.links{display:none}.menu-toggle{display:grid}.hero-inner,.booking-grid,.testimonial-grid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:700px){section{padding:56px 18px}.nav-cta{display:none}.brand{font-size:14px}.nav-inner{padding:10px 12px}.services-grid,.gallery-grid,.form-row{grid-template-columns:minmax(0,1fr)}.gallery-tile{height:260px}.call-fab{display:grid}#booking-form{padding:20px}}
+
+section{padding-top:80px;padding-bottom:80px}
+.how{background:var(--sky)}.how h2{text-align:center;margin-bottom:32px}
+.how ol{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;list-style:none;counter-reset:s}
+.how li{counter-increment:s;background:#fff;padding:24px;border-radius:24px}
+.how li::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--coral);font-weight:700;margin-bottom:14px}
+.service-card{grid-template-rows:auto 1fr auto}.service-card:hover{background:#fff;color:var(--ink);box-shadow:0 14px 34px rgba(50,53,58,.12)}
+.book-this{grid-column:2;justify-self:start;margin-top:10px;padding:8px 20px;border-radius:99px;border:2px solid var(--blue);background:none;color:var(--ink);font-weight:700;font-size:13px;cursor:pointer}.book-this:hover{background:var(--coral)}
+.links a{padding:6px 12px;border-radius:99px}.links{gap:6px}.links a.on{background:var(--sky)}
+.map{display:block;width:fit-content;text-decoration:underline;font-size:14px;margin-top:4px}
+.field input,.field select{min-height:50px}
+.dock{display:none}
+@media(max-width:700px){.how ol{grid-template-columns:1fr}section{padding-top:52px;padding-bottom:52px}
+.dock{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));background:#fff;box-shadow:0 -4px 20px rgba(50,53,58,.14)}
+.dock a{text-align:center;padding:13px;border-radius:99px;font-weight:700;border:2px solid var(--blue)}.dock a+a{background:var(--coral);border-color:var(--coral)}}
+#map{width:100%;height:300px;border:0;border-radius:20px;margin-top:18px}
 </style>
 </head>
 
@@ -503,6 +519,7 @@ footer{display:flex;justify-content:space-between;gap:16px;padding:32px 24px 90p
 
 <!-- ================= BOOKING ================= -->
 
+<section class="how"><div class="wrap"><h2 data-i18n="how_title">Ինչպես գրանցվել</h2><ol><li><h3 data-i18n="how1_t">Լրացրեք հայտը</h3><p data-i18n="how1_p">Ընտրեք ծառայությունը, օրը և ժամը։</p></li><li><h3 data-i18n="how2_t">Մենք կզանգահարենք</h3><p data-i18n="how2_p">Կհաստատենք այցի ժամը։</p></li><li><h3 data-i18n="how3_t">Այցելեք կլինիկա</h3><p data-i18n="how3_p">Շահումյան 145, Արմավիր։</p></li></ol></div></section>
 <section id="booking" class="booking-section">
 
   <div class="wrap">
@@ -536,9 +553,9 @@ footer{display:flex;justify-content:space-between;gap:16px;padding:32px 24px 90p
             Հասցե
           </span>
 
-          <span data-i18n="value_address">
+          <div><span data-i18n="value_address">
             Արմավիր, Շահումյան 145
-          </span>
+          </span><a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=40.1522465,44.0274342&query_place_id=ChIJURI-MRnxakARsRdGN9-eEqA" data-i18n="map_link">Գտնել քարտեզում</a></div>
         </div>
 
 
@@ -580,6 +597,7 @@ footer{display:flex;justify-content:space-between;gap:16px;padding:32px 24px 90p
 
         </div>
 
+      <iframe id="map" title="Tovmasyan Dental Clinic, Shahumyan 145, Armavir" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=40.1522465,44.0274342&z=16&hl=hy&output=embed"></iframe>
       </div>
 
 
@@ -805,9 +823,7 @@ footer{display:flex;justify-content:space-between;gap:16px;padding:32px 24px 90p
 </footer>
 
 
-<a href="tel:+37477033012" class="call-fab" aria-label="Call +374 77 033012">
-  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1Z"/></svg>
-</a>
+<div class="dock"><a href="tel:+37477033012" data-i18n="call_short">Զանգահարել</a><a href="#booking" data-i18n="book_short">Գրանցվել</a></div>
 
 <script>
 
@@ -816,6 +832,7 @@ footer{display:flex;justify-content:space-between;gap:16px;padding:32px 24px 90p
     /* ================= ARMENIAN ================= */
 
     hy: {
+how_title: "Ինչպես գրանցվել", how1_t: "Լրացրեք հայտը", how1_p: "Ընտրեք ծառայությունը, օրը և ժամը։", how2_t: "Մենք կզանգահարենք", how2_p: "Կհաստատենք այցի ժամը։", how3_t: "Այցելեք կլինիկա", how3_p: "Շահումյան 145, Արմավիր։", book_short: "Գրանցվել", call_short: "Զանգահարել", map_link: "Գտնել քարտեզում",
 form_time_label: "Նախընտրելի ժամ", form_time_placeholder: "Ընտրեք ժամը", form_sunday: "Կիրակի օրը փակ է։ Ընտրեք այլ օր։",
 
       skip_link: "Անցնել հիմնական բովանդակությանը",
@@ -1020,6 +1037,7 @@ form_time_label: "Նախընտրելի ժամ", form_time_placeholder: "Ընտր
     /* ================= RUSSIAN ================= */
 
     ru: {
+how_title: "Как записаться", how1_t: "Заполните заявку", how1_p: "Выберите услугу, день и время.", how2_t: "Мы позвоним", how2_p: "Подтвердим время визита.", how3_t: "Приходите в клинику", how3_p: "ул. Шаумяна, 145, Армавир.", book_short: "Записаться", call_short: "Позвонить", map_link: "Открыть на карте",
 form_time_label: "Желаемое время", form_time_placeholder: "Выберите время", form_sunday: "В воскресенье клиника закрыта. Выберите другой день.",
 
       skip_link: "Перейти к основному содержанию",
@@ -1224,6 +1242,7 @@ form_time_label: "Желаемое время", form_time_placeholder: "Выбе
     /* ================= ENGLISH ================= */
 
     en: {
+how_title: "How booking works", how1_t: "Fill in the form", how1_p: "Choose a service, day and time.", how2_t: "We call you", how2_p: "We confirm your appointment time.", how3_t: "Visit the clinic", how3_p: "Shahumyan 145, Armavir.", book_short: "Book", call_short: "Call us", map_link: "Open in maps",
 form_time_label: "Preferred time", form_time_placeholder: "Select a time", form_sunday: "We’re closed on Sundays. Please pick another day.",
 
       skip_link: "Skip to main content",
@@ -1774,6 +1793,18 @@ const now=new Date(),today=d.value===d.min;[...t.options].slice(1).forEach(o=>{c
 if(t.selectedOptions[0]?.disabled)t.selectedIndex=0;hands();};
 t.addEventListener('change',hands);d.addEventListener('change',()=>{check();d.reportValidity();});
 f.addEventListener('reset',()=>setTimeout(check));document.querySelector('.lang-switch').addEventListener('click',check);})();
+</script>
+<script>
+(()=>{const ids=['preventive','restorative','cosmetic','implants','orthodontics','emergency'];
+document.querySelectorAll('.service-card').forEach((c,i)=>{const b=document.createElement('button');b.type='button';b.className='book-this';b.dataset.i18n='book_short';
+b.onclick=()=>{document.getElementById('service').value=ids[i];document.getElementById('booking-form').scrollIntoView({behavior:'smooth'});};c.append(b);});
+setLanguage(document.documentElement.lang);
+const links=[...document.querySelectorAll('.links a')];
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id));}),{rootMargin:'-45% 0px -50%'});
+document.querySelectorAll('main section[id]').forEach(x=>spy.observe(x));})();
+</script>
+<script>
+document.querySelector('.lang-switch').addEventListener('click',()=>{const m=document.getElementById('map');m.src=m.src.replace(/hl=\w+/,'hl='+document.documentElement.lang);});
 </script>
 </body>
 </html>
