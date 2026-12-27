@@ -15,7 +15,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Armenian:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600&family=Noto+Sans+Armenian:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
   :root {
@@ -934,10 +934,83 @@
     form#booking-form { padding: 22px; }
     .info-row { flex-direction: column; gap: 4px; }
   }
+
+  /* ---------- Friendly refresh ---------- */
+  :root{--porcelain:#FFFFFF;--porcelain-dim:#EEF7F4;--ink:#17332E;--teal-deep:#11473E;--teal-mid:#1D6A5C;--gold:#FFC86B;--gold-bright:#FFD894;--line:#DCEBE6;
+    --font-display:'Nunito','Noto Sans Armenian',sans-serif;--font-body:'Nunito','Noto Sans Armenian',sans-serif;--font-mono:'Nunito','Noto Sans Armenian',sans-serif}
+  .eyebrow{display:none}
+  header.site-nav{background:rgba(255,255,255,.92)}
+  .brand,.section-head h2,.hero h1{font-weight:700}
+  .nav-cta,.btn-primary,.btn-ghost,.form-submit,.lang-switch{border-radius:999px}
+  .hero{background:var(--porcelain-dim);color:var(--ink);padding-top:72px;padding-bottom:72px}
+  .hero::after{display:none}
+  .hero h1{margin-top:0;font-size:clamp(34px,5vw,58px)}
+  .hero p.lede{color:#46625C;font-size:18px}
+  .btn-primary,.form-submit{color:#17332E}
+  .btn-ghost{color:var(--ink);border-color:#B9D6CE;background:#fff}
+  .hero-photo{width:100%;aspect-ratio:4/5;max-height:500px;object-fit:cover;border-radius:200px 200px 24px 24px}
+  .section-head h2{margin-top:0}
+  .services-grid{gap:18px;background:none;border:0}
+  .service-card{background:var(--porcelain-dim);border-radius:24px;padding:30px}
+  .service-card:hover{background:#E2F2ED}
+  .service-card .icon{box-sizing:content-box;width:28px;height:28px;padding:12px;background:#fff;border-radius:50%}
+  .service-card:last-child{background:#FFF2D9}
+  .gallery-tile{border-radius:24px}
+  .testimonial-card{border:0;border-radius:24px 24px 24px 6px;background:var(--porcelain-dim)}
+  .testimonial-card p.quote{font-style:normal}
+  .booking-section{margin:0 12px;border-radius:32px}
+  form#booking-form{border-radius:24px}
+  .field input,.field select,.field textarea{border-radius:14px}
+  .field label,.info-row .label{text-transform:none;letter-spacing:0;font-size:13.5px}
+  .reveal{opacity:1;transform:none}
+  @media(max-width:900px){.hero-photo{aspect-ratio:4/3;border-radius:24px}}
+  @media(max-width:700px){.booking-section{margin:0;border-radius:24px 24px 0 0}footer{padding-bottom:90px}}
+
+  /* ---------- Professional pass ---------- */
+  :root{--porcelain-dim:#F4F7F6;--ink:#122B27;--teal-deep:#0E3F37;--gold:#C9A064;--gold-bright:#DDBB82;--line:#DDE5E3;
+    --font-display:'Source Sans 3','Noto Sans Armenian',sans-serif;--font-body:'Source Sans 3','Noto Sans Armenian',sans-serif;--font-mono:'Source Sans 3','Noto Sans Armenian',sans-serif}
+  body{font-size:16px}
+  section{padding-top:88px;padding-bottom:88px}
+  .brand,.section-head h2,.hero h1{font-weight:600}
+  .nav-cta,.btn-primary,.btn-ghost,.form-submit,.lang-switch,.field input,.field select,.field textarea{border-radius:6px}
+  .hero{background:#fff;border-bottom:1px solid var(--line)}
+  .hero h1{font-size:clamp(32px,4.2vw,50px);line-height:1.2}
+  .hero-photo{aspect-ratio:4/3;border-radius:8px}
+  .section-head{margin-bottom:40px}
+  .section-head h2{font-size:clamp(26px,3vw,36px)}
+  .services-grid{gap:0 40px}
+  .service-card,.service-card:last-child,.service-card:hover{background:none;border-radius:0;padding:28px 0;border-top:1px solid var(--line)}
+  .service-card .icon{padding:0;background:none;border-radius:0;margin-bottom:16px}
+  .gallery-tile,form#booking-form{border-radius:8px}
+  .gallery-tile:hover img{transform:none}
+  .testimonial-card{border-radius:0;background:none;border-top:2px solid var(--teal-deep);padding:24px 0}
+  .booking-section{margin:0;border-radius:0}
+  @media(max-width:700px){section{padding-top:56px;padding-bottom:56px}}
+
+  /* ---------- Effects ---------- */
+  @media (prefers-reduced-motion: no-preference){
+    @keyframes rise{from{opacity:0;transform:translateY(28px)}}
+    @keyframes unveil{from{opacity:0;clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}
+    @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(201,160,100,.7)}100%{box-shadow:0 0 0 18px rgba(201,160,100,0)}}
+    .hero h1,.hero .lede,.hero-actions{animation:rise .8s ease both}
+    .hero .lede{animation-delay:.15s}.hero-actions{animation-delay:.3s}
+    .hero-photo{animation:unveil 1.2s ease .2s both}
+    .js-fx .reveal{opacity:0;transform:translateY(36px);transition:opacity .7s ease,transform .7s ease}
+    .js-fx .reveal.in{opacity:1;transform:none}
+    .js-fx .reveal:nth-child(2){transition-delay:.12s}.js-fx .reveal:nth-child(3){transition-delay:.24s}
+    .service-card .icon{transition:transform .35s ease}
+    .service-card:hover .icon{transform:translateY(-5px) scale(1.15) rotate(-6deg)}
+    .gallery-tile:hover img{transform:scale(1.07)}
+    .btn-primary,.nav-cta,.form-submit{transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
+    .btn-primary:hover,.nav-cta:hover,.form-submit:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 10px 22px rgba(14,63,55,.22)}
+    .call-fab{animation:pulse 1.8s infinite}
+  }
+  .progress{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--gold);transform-origin:left;transform:scaleX(0);z-index:70}
 </style>
 </head>
 
 <body>
+<div class="progress" aria-hidden="true"></div>
 
 <a href="#main" class="skip-link" data-i18n="skip_link">
   Անցնել հիմնական բովանդակությանը
@@ -1040,14 +1113,9 @@
         Արմավիր · Մասնավոր ատամնաբուժական կլինիկա
       </span>
 
-      <h1 data-i18n-html="hero_h1">
-        Ժամանակակից ստոմատոլոգիա՝<br>հոգատար և անհատական<br>
-        <em>մոտեցմամբ</em>
-      </h1>
+      <h1 data-i18n-html="hero_h1">Հոգատար ստոմատոլոգիա<br>Արմավիրում</h1>
 
-      <p class="lede" data-i18n="hero_lede">
-        Թովմասյան ատամնաբուժական կլինիկայում համադրում ենք ժամանակակից տեխնոլոգիաները, բժշկական ճշգրտությունն ու անհատական մոտեցումը՝ ապահովելու հարմարավետ, վստահելի և բարձրորակ բուժում։
-      </p>
+      <p class="lede" data-i18n="hero_lede">Վախենո՞ւմ եք ատամնաբույժից։ Ասեք մեզ։ Մենք կբացատրենք ամեն քայլը և չենք շտապի։</p>
 
       <div class="hero-actions">
 
@@ -1069,55 +1137,7 @@
 
     <div class="molar-wrap">
 
-      <svg class="molar-svg"
-           width="300"
-           height="300"
-           viewBox="0 0 300 300"
-           fill="none"
-           xmlns="http://www.w3.org/2000/svg"
-           role="img"
-           aria-label="Ատամի կառուցվածքի գծային պատկեր">
-
-        <path class="draw draw-outline"
-              d="M95 70c-8 20-10 40-4 55 3 8 2 14-4 22-10 13-14 32-8 55 5 19 16 34 21 34 7 0 9-14 12-30 2-11 5-17 12-17s10 6 12 17c3 16 5 30 12 30 5 0 16-15 21-34 6-23 2-42-8-55-6-8-7-14-4-22 6-15 4-35-4-55-9-22-25-33-49-30-9 1-16 7-9 30Z"/>
-
-        <path class="draw draw-outline"
-              d="M78 66C70 44 80 26 108 22c14-2 28 2 42 0 28-4 38 14 30 36"/>
-
-        <path class="draw draw-root"
-              d="M136 176c-2 22-6 42-13 58M164 176c2 22 6 42 13 58"/>
-
-        <circle class="fill-pulp"
-                cx="150"
-                cy="118"
-                r="10"/>
-
-        <line class="label-line"
-              x1="160"
-              y1="118"
-              x2="220"
-              y2="118"/>
-
-        <text x="224"
-              y="121"
-              data-i18n="molar_label_pulp">
-          Պալպային խոռոչ
-        </text>
-
-        <line class="label-line"
-              x1="150"
-              y1="230"
-              x2="150"
-              y2="260"/>
-
-        <text x="150"
-              y="272"
-              text-anchor="middle"
-              data-i18n="molar_label_root">
-          Արմատային ջրանցք
-        </text>
-
-      </svg>
+      <img class="hero-photo" src="clinic1.jpg" alt="Tovmasyan Dental Clinic">
 
     </div>
 
@@ -1142,9 +1162,7 @@
         Ատամնաբուժական ծառայություններ՝<br>մեկ վստահելի վայրում։
       </h2>
 
-      <p data-i18n="services_p">
-        Մենք կենտրոնանում ենք այն բուժումների վրա, որոնք իրականացնում ենք բարձր որակով՝ յուրաքանչյուր հիվանդի կարիքներին համապատասխան անհատական պլանավորմամբ։
-      </p>
+      <p data-i18n="services_p">Չգիտե՞ք՝ որ ծառայությունն է ձեզ պետք։ Ոչինչ, եկեք, և միասին կորոշենք։</p>
 
     </div>
 
@@ -1422,9 +1440,7 @@
         հաջորդ քայլը՝ այստեղ։
       </h2>
 
-      <p data-i18n="booking_p">
-        Լրացրեք կարճ հայտը, նշեք ձեզ հարմար ժամանակը, և մենք կապ կհաստատենք ձեզ հետ՝ այցը հաստատելու համար։
-      </p>
+      <p data-i18n="booking_p">Գրեք մեզ, թե երբ է ձեզ հարմար, և մենք կզանգահարենք՝ այցը հաստատելու համար։</p>
 
     </div>
 
@@ -1734,10 +1750,10 @@
         "Արմավիր · Մասնավոր ատամնաբուժական կլինիկա",
 
       hero_h1:
-        "Ժամանակակից ստոմատոլոգիա՝<br>հոգատար և անհատական<br><em>մոտեցմամբ</em>",
+        "Հոգատար ստոմատոլոգիա<br>Արմավիրում",
 
       hero_lede:
-        "Թովմասյան ատամնաբուժական կլինիկայում համադրում ենք ժամանակակից տեխնոլոգիաները, բժշկական ճշգրտությունն ու անհատական մոտեցումը՝ ապահովելու հարմարավետ, վստահելի և բարձրորակ բուժում։",
+        "Վախենո՞ւմ եք ատամնաբույժից։ Ասեք մեզ։ Մենք կբացատրենք ամեն քայլը և չենք շտապի։",
 
       hero_cta_primary:
         "Գրանցվել այցի",
@@ -1759,7 +1775,7 @@
         "Ատամնաբուժական ծառայություններ՝<br>մեկ վստահելի վայրում։",
 
       services_p:
-        "Մենք կենտրոնանում ենք այն բուժումների վրա, որոնք իրականացնում ենք բարձր որակով՝ յուրաքանչյուր հիվանդի կարիքներին համապատասխան անհատական պլանավորմամբ։",
+        "Չգիտե՞ք՝ որ ծառայությունն է ձեզ պետք։ Ոչինչ, եկեք, և միասին կորոշենք։",
 
       svc1_title:
         "Կանխարգելում և հիգիենա",
@@ -1855,7 +1871,7 @@
         "Ձեր ժպիտի<br>հաջորդ քայլը՝ այստեղ։",
 
       booking_p:
-        "Լրացրեք կարճ հայտը, նշեք ձեզ հարմար ժամանակը, և մենք կապ կհաստատենք ձեզ հետ՝ այցը հաստատելու համար։",
+        "Գրեք մեզ, թե երբ է ձեզ հարմար, և մենք կզանգահարենք՝ այցը հաստատելու համար։",
 
       booking_info_h3:
         "Կլինիկայի տվյալները",
@@ -1937,10 +1953,10 @@
         "Армавир · Частная стоматологическая клиника",
 
       hero_h1:
-        "Современная стоматология<br>с внимательным и индивидуальным<br><em>подходом</em>",
+        "Внимательная стоматология<br>в Армавире",
 
       hero_lede:
-        "В стоматологической клинике Tovmasyan мы сочетаем современные технологии, точность лечения и индивидуальный подход, чтобы каждый визит был комфортным, понятным и качественным.",
+        "Боитесь стоматолога? Просто скажите нам. Мы объясним каждый шаг и не будем торопить.",
 
       hero_cta_primary:
         "Записаться на приём",
@@ -1962,7 +1978,7 @@
         "Стоматологическая помощь<br>в одном месте.",
 
       services_p:
-        "Мы сосредоточены на процедурах, которые можем выполнять на стабильно высоком уровне, подбирая лечение индивидуально для каждого пациента.",
+        "Не знаете, какая услуга вам нужна? Ничего страшного: приходите, и разберёмся вместе.",
 
       svc1_title:
         "Профилактика и гигиена",
@@ -2058,7 +2074,7 @@
         "Следующий шаг<br>к здоровой улыбке.",
 
       booking_p:
-        "Заполните короткую форму и укажите удобную дату. Мы свяжемся с вами, чтобы подтвердить визит.",
+        "Напишите, когда вам удобно, и мы позвоним, чтобы подтвердить визит.",
 
       booking_info_h3:
         "Контакты клиники",
@@ -2140,10 +2156,10 @@
         "Armavir · Private dental clinic",
 
       hero_h1:
-        "Modern dentistry<br>with a thoughtful, individual<br><em>approach</em>",
+        "Attentive dental care<br>in Armavir",
 
       hero_lede:
-        "At Tovmasyan Dental Clinic, we combine modern technology, clinical precision, and individual attention to make every visit comfortable, clear, and carefully considered.",
+        "Nervous about the dentist? Just tell us. We’ll explain every step and won’t rush you.",
 
       hero_cta_primary:
         "Book a visit",
@@ -2165,7 +2181,7 @@
         "Comprehensive dental care<br>in one trusted place.",
 
       services_p:
-        "We focus on the treatments we can deliver to a consistently high standard, with a plan tailored to each patient.",
+        "Not sure what you need? That’s fine. Come in and we’ll work it out together.",
 
       svc1_title:
         "Preventive care & hygiene",
@@ -2261,7 +2277,7 @@
         "The next step<br>toward a healthier smile.",
 
       booking_p:
-        "Complete the short form and tell us your preferred date. We’ll contact you to confirm your visit.",
+        "Tell us when suits you, and we’ll call to confirm your visit.",
 
       booking_info_h3:
         "Clinic details",
@@ -2495,7 +2511,7 @@
     document.getElementById('date');
 
   dateInput.min =
-    new Date().toISOString().split('T')[0];
+    new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().split('T')[0];
 
 
   /* ---------- Scroll reveal ---------- */
@@ -2659,5 +2675,9 @@
 
 </script>
 
+<script>
+  document.documentElement.classList.add('js-fx');
+  addEventListener('scroll',()=>{const m=document.documentElement.scrollHeight-innerHeight;document.querySelector('.progress').style.transform='scaleX('+(m>0?scrollY/m:0)+')';},{passive:true});
+</script>
 </body>
 </html>
